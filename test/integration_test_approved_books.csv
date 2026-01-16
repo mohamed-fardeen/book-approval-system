@@ -1,0 +1,4 @@
+book_id,asin,title,final_decision,final_reason,final_sources
+7246bc92-acf5-4c74-8d38-cb397b77e7e1,b09946c4m8,set of 2 books on sex education books in hindi | सेक्स एजुकेशन,APPROVED,no banned or ambiguous signals detected,"genre_filter, keyword_scan, nlp_classifier"
+8c0e09e6-a3c1-414a-878c-605fb48ff821,b123456789,clean romance novel,APPROVED,no banned or ambiguous signals detected,"genre_filter, keyword_scan, nlp_classifier"
+0a7bfbd6-823e-4e6b-9007-14d74432e4de,b987654321,islamic history guide,APPROVED,no banned or ambiguous signals detected,"genre_filter, keyword_scan, nlp_classifier"

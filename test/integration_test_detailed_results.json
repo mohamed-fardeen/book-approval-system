@@ -1,0 +1,132 @@
+{
+  "approved": [
+    {
+      "book_id": "7246bc92-acf5-4c74-8d38-cb397b77e7e1",
+      "asin": "b09946c4m8",
+      "title": "set of 2 books on sex education books in hindi | सेक्स एजुकेशन",
+      "author": "manoj publications",
+      "publisher": "manoj publications",
+      "description": "sawan presets the books on sms and jokes that laugh your blues away...",
+      "categories": [
+        "books",
+        "health, family & personal development",
+        "healthy living & wellness"
+      ],
+      "language": "hindi",
+      "metadata_missing": false,
+      "raw_text_blob": "set of 2 books on sex education books in hindi | सेक्स एजुकेशन sawan presets the books on sms and jokes that laugh your blues away... books health, family & personal development healthy living & wellness",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {
+        "islam_focused": 0.0,
+        "sexual_explicit": 0.14279363720559132,
+        "haram_topic": 0.02521190970802517,
+        "romance_primary": 0.0,
+        "political_activism": 0.09817704799026572,
+        "ambiguous": 0.0
+      },
+      "final_decision": "APPROVED",
+      "final_reason": "no banned or ambiguous signals detected",
+      "final_sources": [
+        "genre_filter",
+        "keyword_scan",
+        "nlp_classifier"
+      ]
+    },
+    {
+      "book_id": "8c0e09e6-a3c1-414a-878c-605fb48ff821",
+      "asin": "b123456789",
+      "title": "clean romance novel",
+      "author": "jane smith",
+      "publisher": "romance pub",
+      "description": "a heartwarming tale of love and family in small town america.",
+      "categories": [
+        "books",
+        "literature & fiction",
+        "romance",
+        "contemporary"
+      ],
+      "language": "english",
+      "metadata_missing": false,
+      "raw_text_blob": "clean romance novel a heartwarming tale of love and family in small town america. books literature & fiction romance contemporary",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "BANNED",
+      "genre_gate_reason": "banned genre category: romance",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "skipped - failed genre gate",
+      "keyword_trigger": null,
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "APPROVED",
+      "final_reason": "no banned or ambiguous signals detected",
+      "final_sources": [
+        "genre_filter",
+        "keyword_scan",
+        "nlp_classifier"
+      ]
+    },
+    {
+      "book_id": "0a7bfbd6-823e-4e6b-9007-14d74432e4de",
+      "asin": "b987654321",
+      "title": "islamic history guide",
+      "author": "ahmad khan",
+      "publisher": "islamic press",
+      "description": "comprehensive guide to islamic history and teachings.",
+      "categories": [
+        "books",
+        "religion",
+        "islam"
+      ],
+      "language": "english",
+      "metadata_missing": false,
+      "raw_text_blob": "islamic history guide comprehensive guide to islamic history and teachings. books religion islam",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {
+        "islam_focused": 0.19891427348008703,
+        "sexual_explicit": 0.0,
+        "haram_topic": 0.0,
+        "romance_primary": 0.09489031688348717,
+        "political_activism": 0.0,
+        "ambiguous": 0.0
+      },
+      "final_decision": "APPROVED",
+      "final_reason": "no banned or ambiguous signals detected",
+      "final_sources": [
+        "genre_filter",
+        "keyword_scan",
+        "nlp_classifier"
+      ]
+    }
+  ],
+  "banned": [],
+  "manual_review": [],
+  "statistics": {
+    "total": 3,
+    "approved": 3,
+    "banned": 0,
+    "manual_review": 0,
+    "banned_by_source": {
+      "keyword_scan": 0,
+      "nlp_classifier": 0
+    },
+    "manual_review_by_source": {
+      "keyword_scan": 0,
+      "nlp_classifier": 0,
+      "metadata_check": 0
+    }
+  }
+}

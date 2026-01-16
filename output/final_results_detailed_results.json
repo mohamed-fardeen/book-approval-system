@@ -1,0 +1,707 @@
+{
+  "approved": [
+    {
+      "book_id": "020e319a-8f01-4625-a41a-9517e10335b0",
+      "asin": "9780008791681",
+      "title": "girls who play dead: an uputdownable gothic thriller from the author of their vicious games, for fans of holly jackson",
+      "author": "joelle wellington",
+      "publisher": "harper fire",
+      "description": "two siblings investigate the murder of a friend only to unearth even more deadly mysteries in their small town in this page-turning young adult thriller from the acclaimed author of their vicious games.when mikky graves left his small, stifling hometown of prophets lake to live with his estranged mother, he thought nothing could ever make him return for good.until his sister kyla’s best friend, erin, is murdered.mikky never worried about leaving kyla behind at their family-owned funeral home so long as she had erin. but when mikky heads home, determined to help kyla grieve, the sister he encounters barely resembles the one he remembers. mikky decides, then and there, to do the one thing that seems even more impossible than returning: stay.as kyla spirals further into her rage and secrets, mikky realizes the only thing that can help his sister is finding the truth about who killed erin. but the more he investigates, the further he’s pulled into other ugly mysteries of prophets lake and the beauty brand that is its lifeblood. the town’s rot runs deep, and everyone has something to hide. perhaps no one more than kyla herself.perfect for fans of holly jackson and david lynch, girls who play dead is an unputdownable suburban gothic mystery-thriller.",
+      "categories": [
+        "books",
+        "teen & young adult",
+        "literature & fiction",
+        "action & adventure"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "girls who play dead: an uputdownable gothic thriller from the author of their vicious games, for fans of holly jackson two siblings investigate the murder of a friend only to unearth even more deadly mysteries in their small town in this page-turning young adult thriller from the acclaimed author of their vicious games.when mikky graves left his small, stifling hometown of prophets lake to live with his estranged mother, he thought nothing could ever make him return for good.until his sister kyla’s best friend, erin, is murdered.mikky never worried about leaving kyla behind at their family-owned funeral home so long as she had erin. but when mikky heads home, determined to help kyla grieve, the sister he encounters barely resembles the one he remembers. mikky decides, then and there, to do the one thing that seems even more impossible than returning: stay.as kyla spirals further into her rage and secrets, mikky realizes the only thing that can help his sister is finding the truth about who killed erin. but the more he investigates, the further he’s pulled into other ugly mysteries of prophets lake and the beauty brand that is its lifeblood. the town’s rot runs deep, and everyone has something to hide. perhaps no one more than kyla herself.perfect for fans of holly jackson and david lynch, girls who play dead is an unputdownable suburban gothic mystery-thriller. books teen & young adult literature & fiction action & adventure",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {
+        "political_activism": 0.09797645537506097,
+        "romance_primary": 0.0,
+        "islam_focused": 0.12899490661496305,
+        "sexual_explicit": 0.04687442949124582,
+        "ambiguous": 0.23105934995576777,
+        "haram_topic": 0.0
+      },
+      "final_decision": "APPROVED",
+      "final_reason": "no banned or ambiguous signals detected",
+      "final_sources": [
+        "genre_filter",
+        "keyword_scan",
+        "nlp_classifier"
+      ]
+    },
+    {
+      "book_id": "3be4516b-0cc9-4d42-97ec-2cca15b73552",
+      "asin": "9780008498610",
+      "title": "no escape: the true story of china s genocide of the uyghurs",
+      "author": "nury turkel",
+      "publisher": "william collins",
+      "description": "'anyone interested in the future of autocracy should buy it' anne applebaum, author of twilight of demoracy'no escape is what the world needs to read' nathan law, nobel peace prize nomineea devastating account of china's genocide of the uyghurs, by a leading uyghur activist and time #100 nominee",
+      "categories": [
+        "books",
+        "history",
+        "world",
+        "genocide & ethnic cleansing history"
+      ],
+      "language": "english",
+      "metadata_missing": false,
+      "raw_text_blob": "no escape: the true story of china s genocide of the uyghurs 'anyone interested in the future of autocracy should buy it' anne applebaum, author of twilight of demoracy'no escape is what the world needs to read' nathan law, nobel peace prize nomineea devastating account of china's genocide of the uyghurs, by a leading uyghur activist and time #100 nominee books history world genocide & ethnic cleansing history",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {
+        "political_activism": 0.01348855650079668,
+        "romance_primary": 0.049945034692289225,
+        "islam_focused": 0.20540427629576938,
+        "sexual_explicit": 0.08167315109649012,
+        "ambiguous": 0.028133333008003206,
+        "haram_topic": 0.06077174291562301
+      },
+      "final_decision": "APPROVED",
+      "final_reason": "no banned or ambiguous signals detected",
+      "final_sources": [
+        "genre_filter",
+        "keyword_scan",
+        "nlp_classifier"
+      ]
+    },
+    {
+      "book_id": "e7b8cacc-f2c2-4760-a37f-1d9e660e0624",
+      "asin": "9780008503628",
+      "title": "little experts — superhero plants: chris packham’s unmissable, new illustrated non-fiction children’s book for 2025 on plants, the environment and protecting our planet",
+      "author": "chris packham, jake williams",
+      "publisher": "red shed",
+      "description": "get up close to nature with naturalist and tv presenter chris packham cbe and encounter the amazing plant superheroes that will help us save the world.what links seaweed, forests and oranges? they are all superhero plants! explore the amazing plants that will help us save the world with chris packham cbe, one of the uk’s leading naturalists and an award-winning conservationist. discover some incredible plants and the amazing jobs they do – from supporting wildlife and providing food, materials for clothing or for building to inspiring inventions and new technology, and so much more!packed with fun, facts and challenges – perfect for readers aged 6 to 9.welcome to little experts – inspiring the next generation of experts!• written by expert authors, famous for their passion and expertise• must-read introductions to key non-fiction topics with colour illustrations throughout• created to empower and inspire!also available in the series:superhero animals by chris packham cbe.how to build a home by george clarke, an architect, writer, lecturer and tv presenter.how families are made by dr amir khan, an award-winning full-time gp and resident doctor on lorraine and good morning britain.why money matters by deborah meaden, entrepreneur, dragons’ den investor and host of the bbc radio 5 live’s the big green money show podcast.amazing bodies and how to save a life by dr ronx, award-winning trans non-binary emergency doctor and tv presenter.marvellous vehicles by james may, a writer and broadcaster who is best known for co-presenting top gear and the grand tour.why politics matters by alastair campbell, a writer, podcaster and strategist who is best known for his work as former pm tony blair’s spokesperson.",
+      "categories": [
+        "books",
+        "children's books",
+        "science, nature & technology",
+        "nature"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "little experts — superhero plants: chris packham’s unmissable, new illustrated non-fiction children’s book for 2025 on plants, the environment and protecting our planet get up close to nature with naturalist and tv presenter chris packham cbe and encounter the amazing plant superheroes that will help us save the world.what links seaweed, forests and oranges? they are all superhero plants! explore the amazing plants that will help us save the world with chris packham cbe, one of the uk’s leading naturalists and an award-winning conservationist. discover some incredible plants and the amazing jobs they do – from supporting wildlife and providing food, materials for clothing or for building to inspiring inventions and new technology, and so much more!packed with fun, facts and challenges – perfect for readers aged 6 to 9.welcome to little experts – inspiring the next generation of experts!• written by expert authors, famous for their passion and expertise• must-read introductions to key non-fiction topics with colour illustrations throughout• created to empower and inspire!also available in the series:superhero animals by chris packham cbe.how to build a home by george clarke, an architect, writer, lecturer and tv presenter.how families are made by dr amir khan, an award-winning full-time gp and resident doctor on lorraine and good morning britain.why money matters by deborah meaden, entrepreneur, dragons’ den investor and host of the bbc radio 5 live’s the big green money show podcast.amazing bodies and how to save a life by dr ronx, award-winning trans non-binary emergency doctor and tv presenter.marvellous vehicles by james may, a writer and broadcaster who is best known for co-presenting top gear and the grand tour.why politics matters by alastair campbell, a writer, podcaster and strategist who is best known for his work as former pm tony blair’s spokesperson. books children's books science, nature & technology nature",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {
+        "political_activism": 0.09193976062303946,
+        "romance_primary": 0.1769274666402191,
+        "islam_focused": 0.0,
+        "sexual_explicit": 0.38631296642526336,
+        "ambiguous": 0.03512208374166392,
+        "haram_topic": 0.06252317458843315
+      },
+      "final_decision": "APPROVED",
+      "final_reason": "no banned or ambiguous signals detected",
+      "final_sources": [
+        "genre_filter",
+        "keyword_scan",
+        "nlp_classifier"
+      ]
+    },
+    {
+      "book_id": "d18a573f-8730-40c0-9ab0-ec21b33eaeab",
+      "asin": "9780008587567",
+      "title": "santa & son: new for 2025, a hilarious, illustrated christmas adventure for young readers from bestselling children’s author david walliams",
+      "author": "david walliams, adam stower",
+      "publisher": "harpercollins",
+      "description": "from number one king of comedy david walliams comes his first christmas caper – packed full of hilarious toy-shop action!??the perfect christmas gift for kids of all ages??hilarious seasonal adventure from king of comedy david walliams??a fun, funny and heartwarming story for the whole familyit’s the night of christmas eve.in the most famous toy shop in the world, a robbery is underway. the shop’s santa and his son are locked inside with the baddies.can our heroes stop them using just the toys in the shop as weapons? pogo sticks! bouncy balls! remote-controlled helicopters! bubble guns! slime! slinkies! stink bombs!santa & son is a hilarious action adventure, and sure to become a christmas classic.",
+      "categories": [
+        "books",
+        "children's books",
+        "literature & fiction",
+        "growing up & facts of life"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "santa & son: new for 2025, a hilarious, illustrated christmas adventure for young readers from bestselling children’s author david walliams from number one king of comedy david walliams comes his first christmas caper – packed full of hilarious toy-shop action!??the perfect christmas gift for kids of all ages??hilarious seasonal adventure from king of comedy david walliams??a fun, funny and heartwarming story for the whole familyit’s the night of christmas eve.in the most famous toy shop in the world, a robbery is underway. the shop’s santa and his son are locked inside with the baddies.can our heroes stop them using just the toys in the shop as weapons? pogo sticks! bouncy balls! remote-controlled helicopters! bubble guns! slime! slinkies! stink bombs!santa & son is a hilarious action adventure, and sure to become a christmas classic. books children's books literature & fiction growing up & facts of life",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {
+        "political_activism": 0.05848983073296782,
+        "romance_primary": 0.19475151728936638,
+        "islam_focused": 0.012025525334211903,
+        "sexual_explicit": 0.18563983948745724,
+        "ambiguous": 0.045217565626606476,
+        "haram_topic": 0.07561162822855194
+      },
+      "final_decision": "APPROVED",
+      "final_reason": "no banned or ambiguous signals detected",
+      "final_sources": [
+        "genre_filter",
+        "keyword_scan",
+        "nlp_classifier"
+      ]
+    }
+  ],
+  "banned": [
+    {
+      "book_id": "3caa4ca6-3add-4dbb-9731-75870c4db6db",
+      "asin": "9780008787028",
+      "title": "plus-sized misadventures in love!, volume 1: the first instalment of the new breakout manga series: book 1",
+      "author": "mamakari",
+      "publisher": "fourth estate ltd",
+      "description": "in the vein of a silent voice and perfect world, plus-sized misadventures in love is poised to be a breakout manga series! meet yumeko, an introverted young woman who suffers amnesia after a car accident and suddenly becomes a new person?outgoing, self-confident, and ready to take on the world.yumeko has never been happy – with herself, her job, her looks, her life. but after surviving a serious accident, she wakes from a coma with a completely different outlook. where she was once withdrawn and self-conscious, she has suddenly become outgoing and absolutely in love with herself and everything around her.those who know her are shocked by yumeko’s personality shift, but quickly find themselves drawn to her positive energy and joy.everything seems to be going right for yumeko. that is, until she learns the accident that transformed her might have been an attempt on her life. will yumeko be able to keep living her best life, or will the mystery of what truly happened cause her to slip back into her old self?",
+      "categories": [
+        "books",
+        "teen & young adult",
+        "comics & graphic novels",
+        "manga"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "plus-sized misadventures in love!, volume 1: the first instalment of the new breakout manga series: book 1 in the vein of a silent voice and perfect world, plus-sized misadventures in love is poised to be a breakout manga series! meet yumeko, an introverted young woman who suffers amnesia after a car accident and suddenly becomes a new person?outgoing, self-confident, and ready to take on the world.yumeko has never been happy – with herself, her job, her looks, her life. but after surviving a serious accident, she wakes from a coma with a completely different outlook. where she was once withdrawn and self-conscious, she has suddenly become outgoing and absolutely in love with herself and everything around her.those who know her are shocked by yumeko’s personality shift, but quickly find themselves drawn to her positive energy and joy.everything seems to be going right for yumeko. that is, until she learns the accident that transformed her might have been an attempt on her life. will yumeko be able to keep living her best life, or will the mystery of what truly happened cause her to slip back into her old self? books teen & young adult comics & graphic novels manga",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "romance-primary keyword",
+      "keyword_trigger": "love",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: romance-primary keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "9a6250f6-c514-4697-bb9a-ea3d1cd3f6e7",
+      "asin": "9780008788421",
+      "title": "snowed in at the wildest dreams bookshop: new for 2025, a gorgeously cosy ya rom-com: book 2",
+      "author": "gracie page",
+      "publisher": "harper fire",
+      "description": "curl up this winter with snowed in at the wildest dreams bookshop, a gorgeously cosy, grumpy x sunshine romcom for fans of lynn painter and jenny han.when snow falls, sparks fly…ivy’s first term at art college hasn’t gone to plan. lacking in friends and inspiration, she’s looking forward to a quiet, cosy, antisocial winter holiday working at the wildest dreams bookshop.except, her sleepy small town is suddenly full of chirpy tourists, including trip – her most annoyingly sunshine-y (and annoyingly handsome) new customer of all, who’s desperate for ivy to show him the sights of fox bay.ivy doesn’t think there’s much of interest in her hometown, but can seeing it through trip’s eyes give her a fresh perspective? and when they both get roped in to helping save the local school show, might trip be the unlikely inspiration ivy needs to get her creative sparks flying again?tropes:· grumpy x sunshine· small town· forced proximity· slow burn",
+      "categories": [
+        "books",
+        "teen & young adult",
+        "literature & fiction",
+        "humorous"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "snowed in at the wildest dreams bookshop: new for 2025, a gorgeously cosy ya rom-com: book 2 curl up this winter with snowed in at the wildest dreams bookshop, a gorgeously cosy, grumpy x sunshine romcom for fans of lynn painter and jenny han.when snow falls, sparks fly…ivy’s first term at art college hasn’t gone to plan. lacking in friends and inspiration, she’s looking forward to a quiet, cosy, antisocial winter holiday working at the wildest dreams bookshop.except, her sleepy small town is suddenly full of chirpy tourists, including trip – her most annoyingly sunshine-y (and annoyingly handsome) new customer of all, who’s desperate for ivy to show him the sights of fox bay.ivy doesn’t think there’s much of interest in her hometown, but can seeing it through trip’s eyes give her a fresh perspective? and when they both get roped in to helping save the local school show, might trip be the unlikely inspiration ivy needs to get her creative sparks flying again?tropes:· grumpy x sunshine· small town· forced proximity· slow burn books teen & young adult literature & fiction humorous",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "romance-primary keyword",
+      "keyword_trigger": "rom-com",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: romance-primary keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "1e79689a-cc4f-470a-adc0-d7e382c9406a",
+      "asin": "9780008789473",
+      "title": "howl's moving castle 40th anniversary deluxe edition",
+      "author": "diana wynne jones",
+      "publisher": "harpercollinschildrenâ€™sbooks",
+      "description": "‘one of the greatest ever writers for children’ – garth nix‘a true original’ – katherine rundell‘truly magical … guaranteed to leave you gasping’ the bookseller‘she is the best writer of magical fantasy for children’ evening standardin this beloved modern classic, young sophie hatter from the land of ingary catches the unwelcome attention of the witch of the waste and is put under a spell… deciding she has nothing more to lose, sophie makes her way to the moving castle that hovers on the hills above her town, market chipping. but the castle belongs to the dreaded wizard howl, whose appetite, they say, is satisfied only by the souls of young girls…there sophie meets michael, howl’s apprentice, and calcifer the fire demon, with whom she agrees a pact. her entanglements with calcifer, howl and michael and her quest to break her curse come alive with diana wynne jones’s unique combination of magic, humour and imagination.from one of the most beloved, bestselling and award-winning fantasy writers of all time.",
+      "categories": [
+        "books",
+        "children's books",
+        "history",
+        "by region & country"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "howl's moving castle 40th anniversary deluxe edition ‘one of the greatest ever writers for children’ – garth nix‘a true original’ – katherine rundell‘truly magical … guaranteed to leave you gasping’ the bookseller‘she is the best writer of magical fantasy for children’ evening standardin this beloved modern classic, young sophie hatter from the land of ingary catches the unwelcome attention of the witch of the waste and is put under a spell… deciding she has nothing more to lose, sophie makes her way to the moving castle that hovers on the hills above her town, market chipping. but the castle belongs to the dreaded wizard howl, whose appetite, they say, is satisfied only by the souls of young girls…there sophie meets michael, howl’s apprentice, and calcifer the fire demon, with whom she agrees a pact. her entanglements with calcifer, howl and michael and her quest to break her curse come alive with diana wynne jones’s unique combination of magic, humour and imagination.from one of the most beloved, bestselling and award-winning fantasy writers of all time. books children's books history by region & country",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "romance-primary keyword",
+      "keyword_trigger": "love",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: romance-primary keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "69493f81-9f2e-44d5-9b25-64be1d384285",
+      "asin": "9780008789596",
+      "title": "flow: the official picture book of the hit movie, the perfect gift for children and adults (flow the movie)",
+      "author": "farshore",
+      "publisher": "farshore",
+      "description": "a stunning picture book adaptation of the oscar-winning film that has enchanted audiences around the globe.",
+      "categories": [
+        "books",
+        "children's books",
+        "literature & fiction",
+        "growing up & facts of life"
+      ],
+      "language": "english",
+      "metadata_missing": false,
+      "raw_text_blob": "flow: the official picture book of the hit movie, the perfect gift for children and adults (flow the movie) a stunning picture book adaptation of the oscar-winning film that has enchanted audiences around the globe. books children's books literature & fiction growing up & facts of life",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "haram topic keyword",
+      "keyword_trigger": "cia",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: haram topic keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "fe0fe8cd-7e3c-4f24-a711-682dac421422",
+      "asin": "9780008789961",
+      "title": "minecraft chicken jockey combat book: new official illustrated children’s minecraft facts, jokes and would you rathers book. the perfect gift for kids aged 6, 7, 8, 9 and 10!",
+      "author": "mojang ab",
+      "publisher": "farshore",
+      "description": "if you enjoyed a minecraft movie, you’ll love this book! battle your favourite mobs and become a master of combat! throw your favourite mobs into the fighting ring and choose which one you think would win! check out each mob’s strengths and weaknesses, and discover tips and tricks on how you can combat them yourselves.full of facts, tips, jokes and would you rathers, you’ll be debating with your friends and in fits of giggles the entire way through.",
+      "categories": [
+        "books",
+        "children's books",
+        "arts & photography",
+        "performing arts"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "minecraft chicken jockey combat book: new official illustrated children’s minecraft facts, jokes and would you rathers book. the perfect gift for kids aged 6, 7, 8, 9 and 10! if you enjoyed a minecraft movie, you’ll love this book! battle your favourite mobs and become a master of combat! throw your favourite mobs into the fighting ring and choose which one you think would win! check out each mob’s strengths and weaknesses, and discover tips and tricks on how you can combat them yourselves.full of facts, tips, jokes and would you rathers, you’ll be debating with your friends and in fits of giggles the entire way through. books children's books arts & photography performing arts",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "romance-primary keyword",
+      "keyword_trigger": "love",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: romance-primary keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "56b2310f-671e-4c11-bf0c-a7acc87f6ae5",
+      "asin": "9780008791124",
+      "title": "the last soldier of nava",
+      "author": "yejin suh",
+      "publisher": "magpie",
+      "description": "in this korean mythology inspired sapphic fantasy, a young woman with shadow magic is awakened after a thousand years to heal her nation and her own troubled memory, even as she falls for the sister of a saint she killed in her past life. 'yejin suh weaves together korean mythology and sweeping fantasy with vibrant creativity' sophie kim, no.1 sunday times bestselling author of the god and the gumiho according to legend, the soldier drowned entire kingdoms in darkness. yet, the soldier was only a girl, robbed of her will and raised as a weapon for her power-hungry father. when she awakens years later, freedom takes the form of a hidden life and a new name: shadow. as war brews and magical dead zones devour the natural world, shadow is captured and pulled back into court life by her immortal father’s new prodigy, scarlet, a diabolical woman obsessed with her sister’s murder. a murder shadow herself committed in a past life. shadow’s control over darkness holds the key to restoring the balance of their world, but a serpentine court hides greed, corruption, and her father’s new plot to resurrect his fading magic. if she’s to survive and save her nation, shadow will have to hide her past and rely on the woman who captured her?even as they unwind the legends that brought them together and face their growing attraction.",
+      "categories": [
+        "books",
+        "science fiction & fantasy",
+        "fantasy",
+        "paranormal & urban"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "the last soldier of nava in this korean mythology inspired sapphic fantasy, a young woman with shadow magic is awakened after a thousand years to heal her nation and her own troubled memory, even as she falls for the sister of a saint she killed in her past life. 'yejin suh weaves together korean mythology and sweeping fantasy with vibrant creativity' sophie kim, no.1 sunday times bestselling author of the god and the gumiho according to legend, the soldier drowned entire kingdoms in darkness. yet, the soldier was only a girl, robbed of her will and raised as a weapon for her power-hungry father. when she awakens years later, freedom takes the form of a hidden life and a new name: shadow. as war brews and magical dead zones devour the natural world, shadow is captured and pulled back into court life by her immortal father’s new prodigy, scarlet, a diabolical woman obsessed with her sister’s murder. a murder shadow herself committed in a past life. shadow’s control over darkness holds the key to restoring the balance of their world, but a serpentine court hides greed, corruption, and her father’s new plot to resurrect his fading magic. if she’s to survive and save her nation, shadow will have to hide her past and rely on the woman who captured her?even as they unwind the legends that brought them together and face their growing attraction. books science fiction & fantasy fantasy paranormal & urban",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "lgbt keyword detected",
+      "keyword_trigger": "sapphic",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: lgbt keyword detected",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "f4b6a484-bf61-4eff-9f0b-4857e6335abb",
+      "asin": "9780008791889",
+      "title": "the phoenix pencil company",
+      "author": "allison king",
+      "publisher": "fourth estate",
+      "description": "'absorbing' guardian 'magical’ good housekeeping 'suspenseful' mail on sunday ‘wildly inventive’ liz moore june 2025 reese witherspoon book club pick in this dazzling debut novel, a young reclusive coder unearths the story of a lost shanghai pencil company and a legacy of magic, espionage and family secrets that will alter the path of her life forever. monica tsai spends most days on her computer coding for a program that seeks to connect strangers online. a self-confessed recluse, she finds herself escaping into a digital world, counting the days until she can return home to her beloved grandparents. they are now in their nineties, and she worries about them – especially her grandmother yun whose memory has begun to fade. monica has become intent on tracking down her grandmother yun’s long-lost cousin, meng, before it’s too late. in her search, monica connects with a young woman archivist who presents her with a single pencil that holds a clue to a hidden family history. through this discovery monica comes to learn of her grandmother’s years in shanghai, working at the phoenix pencil company. as wwii raged outside their door, yun and meng came into a power unique to the women in their family: the ability to reclaim stories from the pencils they were written with. but when government officials uncovered their secret ability, they were both forced into a life of espionage, betraying other people’s stories to survive. these shocking revelations set monica on a path that will change all their lives in ways she can scarcely imagine. at once a sweeping family epic and a powerful love story with deep emotional resonance, allison king’s brilliantly inventive debut novel pushes us to question how well we really know our own stories and the many beguiling ways they can connect our lives. 'nods to gabriel garcía márquez … an intimate story of familial love and connection throughout the generations ' independent 'a suspenseful family epic fueled by love and espionage ’ mail on sunday 'a reminder of how family ties shape us’ woman & home 'allison king is a talent to watch’ liz moore 'a beautiful ode to the warmth of family connection' ray nayler 'a stunning debut … had me smiling through my tears' fonda lee 'an impressive juggling act of voices that made me feel like i was in on a secret … a rare novel' sequoia nagamatsu",
+      "categories": [
+        "books",
+        "literature & fiction",
+        "myths, legends & sagas",
+        "european"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "the phoenix pencil company 'absorbing' guardian 'magical’ good housekeeping 'suspenseful' mail on sunday ‘wildly inventive’ liz moore june 2025 reese witherspoon book club pick in this dazzling debut novel, a young reclusive coder unearths the story of a lost shanghai pencil company and a legacy of magic, espionage and family secrets that will alter the path of her life forever. monica tsai spends most days on her computer coding for a program that seeks to connect strangers online. a self-confessed recluse, she finds herself escaping into a digital world, counting the days until she can return home to her beloved grandparents. they are now in their nineties, and she worries about them – especially her grandmother yun whose memory has begun to fade. monica has become intent on tracking down her grandmother yun’s long-lost cousin, meng, before it’s too late. in her search, monica connects with a young woman archivist who presents her with a single pencil that holds a clue to a hidden family history. through this discovery monica comes to learn of her grandmother’s years in shanghai, working at the phoenix pencil company. as wwii raged outside their door, yun and meng came into a power unique to the women in their family: the ability to reclaim stories from the pencils they were written with. but when government officials uncovered their secret ability, they were both forced into a life of espionage, betraying other people’s stories to survive. these shocking revelations set monica on a path that will change all their lives in ways she can scarcely imagine. at once a sweeping family epic and a powerful love story with deep emotional resonance, allison king’s brilliantly inventive debut novel pushes us to question how well we really know our own stories and the many beguiling ways they can connect our lives. 'nods to gabriel garcía márquez … an intimate story of familial love and connection throughout the generations ' independent 'a suspenseful family epic fueled by love and espionage ’ mail on sunday 'a reminder of how family ties shape us’ woman & home 'allison king is a talent to watch’ liz moore 'a beautiful ode to the warmth of family connection' ray nayler 'a stunning debut … had me smiling through my tears' fonda lee 'an impressive juggling act of voices that made me feel like i was in on a secret … a rare novel' sequoia nagamatsu books literature & fiction myths, legends & sagas european",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "romance-primary keyword",
+      "keyword_trigger": "love",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: romance-primary keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "7b0edd22-744d-4b7e-86da-dd87f3c71780",
+      "asin": "9780008498641",
+      "title": "no escape",
+      "author": "nury turkel",
+      "publisher": "william collins",
+      "description": "’anyone interested in the future of autocracy should buy it’ anne applebaum, author of twilight of demoracy **shortlisted for the moore prize for human rights literature** a devastating account of china’s genocide of the uyghurs, by a leading uyghur activist and time #100 nominee nury turkel was born in a ‘re-education’ camp in china at the height of the cultural revolution. he spent the first several months of his life in captivity with his mother, who was beaten and starved while pregnant with him, whilst his father served a penal sentence in an agricultural labour camp. following this traumatic start – and not without a heavy dose of good fortune – he was later able to travel to the us for his undergraduate studies in 1995 and was granted asylum in the country in 1998 where, as a lawyer, he is now a tireless and renowned activist for the plight of his people. part memoir, part call-to-action, no escape will be the first major book to tell the story of the chinese government’s terrible oppression of the uyghur people from the inside, detailing the labour camps, ethnic and religious oppression, forced sterilisation of women and the surveillance tech that have made xinjiang – in the words of one uyghur who managed to flee – ‘a police surveillance state unlike any the world has ever known’.",
+      "categories": [
+        "books",
+        "higher education textbooks",
+        "social sciences",
+        "political science"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "no escape ’anyone interested in the future of autocracy should buy it’ anne applebaum, author of twilight of demoracy **shortlisted for the moore prize for human rights literature** a devastating account of china’s genocide of the uyghurs, by a leading uyghur activist and time #100 nominee nury turkel was born in a ‘re-education’ camp in china at the height of the cultural revolution. he spent the first several months of his life in captivity with his mother, who was beaten and starved while pregnant with him, whilst his father served a penal sentence in an agricultural labour camp. following this traumatic start – and not without a heavy dose of good fortune – he was later able to travel to the us for his undergraduate studies in 1995 and was granted asylum in the country in 1998 where, as a lawyer, he is now a tireless and renowned activist for the plight of his people. part memoir, part call-to-action, no escape will be the first major book to tell the story of the chinese government’s terrible oppression of the uyghur people from the inside, detailing the labour camps, ethnic and religious oppression, forced sterilisation of women and the surveillance tech that have made xinjiang – in the words of one uyghur who managed to flee – ‘a police surveillance state unlike any the world has ever known’. books higher education textbooks social sciences political science",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "haram topic keyword",
+      "keyword_trigger": "political",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: haram topic keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "c28f7a83-1597-421b-a0e6-8064023747e7",
+      "asin": "9780008520618",
+      "title": "smart sex: the self-help book to revolutionise your life with advice on how to have more fun, increase your pleasure and improve your relationships – new in paperback for 2025!",
+      "author": "dr emily morse",
+      "publisher": "hq",
+      "description": "host of the #1 podcast sex with emily, sex educator and expert in human sexuality, dr emily morse offers a ground-breaking new guide to sex and pleasure.unlock the best sex of your life in this liberating and empowering guide from sex educator and human sexuality expert, and host of the top podcast, sex with emily.in this revolutionary book, dr. emily morse argues powerfully that we need to start prioritising pleasure in our lives and that sex is integral to our self-care. smart sex introduces a ground-breaking framework that will change the way you think about sex and pleasure, helping you discover:a new sexual intelligence that will allow you to connect deeply with your body, your desires, and understand the psychological and physical blocks that stop you from experiencing pleasurenew techniques to communicate your needs with your partnerthe truth and science behind pleasure including how to start having more plentiful, powerful, and satisfying orgasmseverything you need to know to be a good lover, from collaboration to technique (hint: it''s not what you think.)drawing from science, research, and lived experience, smart sex will help you radically improve your sex life, your confidence, and your relationships. this is a liberating guide to finally experiencing the best sex of your life.‘morse is undoubtedly helping to shepherd women’s sexual health and sexuality into the booming mainstream wellness sphere.’ the times",
+      "categories": [
+        "books",
+        "higher education textbooks",
+        "social sciences",
+        "psychology"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "smart sex: the self-help book to revolutionise your life with advice on how to have more fun, increase your pleasure and improve your relationships – new in paperback for 2025! host of the #1 podcast sex with emily, sex educator and expert in human sexuality, dr emily morse offers a ground-breaking new guide to sex and pleasure.unlock the best sex of your life in this liberating and empowering guide from sex educator and human sexuality expert, and host of the top podcast, sex with emily.in this revolutionary book, dr. emily morse argues powerfully that we need to start prioritising pleasure in our lives and that sex is integral to our self-care. smart sex introduces a ground-breaking framework that will change the way you think about sex and pleasure, helping you discover:a new sexual intelligence that will allow you to connect deeply with your body, your desires, and understand the psychological and physical blocks that stop you from experiencing pleasurenew techniques to communicate your needs with your partnerthe truth and science behind pleasure including how to start having more plentiful, powerful, and satisfying orgasmseverything you need to know to be a good lover, from collaboration to technique (hint: it''s not what you think.)drawing from science, research, and lived experience, smart sex will help you radically improve your sex life, your confidence, and your relationships. this is a liberating guide to finally experiencing the best sex of your life.‘morse is undoubtedly helping to shepherd women’s sexual health and sexuality into the booming mainstream wellness sphere.’ the times books higher education textbooks social sciences psychology",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "explicit sexual content keyword",
+      "keyword_trigger": "orgasms",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: explicit sexual content keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "70b8dceb-61ae-4a90-817b-de816ad9b395",
+      "asin": "9780008534929",
+      "title": "untitled fiction one: the new and compulsive sunday times bestselling novel from elizabeth day; a suspenseful and thrilling insight into politics and privilege",
+      "author": "elizabeth day",
+      "publisher": "fourth estate",
+      "description": "‘intelligent, darkly humorous and brilliantly written’ stanley tucci‘this is elizabeth day''s writing at its finest’ dolly alderton‘a tantalising portrait of privilege and power’ the timesin this compulsive story of betrayal, old bonds and buried scandals, one british establishment family comes face to face with the consequences of privilege and the true cost of power.martin and ben were friends for decades ? best friends, martin would have said ? before the terrible events at ben’s 40th birthday party tore them apart. so when martin receives a surprise invitation back into the inner sanctum of the dazzling fitzmaurice family after seven years of silence, he can’t resist the chance to get his revenge.ben has risen through the ranks of power, and is now touted as the next prime minister. but martin can’t help but notice certain flies in the ointment… ben’s wife, serena, for instance, whose privileged existence is beginning to feel like a gilded cage. or their daughter, cosima, an environmental activist fighting against everything her parents once stood for. or the disgraced mp richard take, determined to make his big comeback. and then there’s fliss, the fitzmaurice black sheep, whose untimely death sparks more suspicion than closure. through their intertwined stories, we see a family – and a nation – unravelling under the weight of its secrets.with everyone watching, the stage is set for a reckoning. it''s time for martin and ben to confront what love truly means when everything?family, power, and loyalty?is on the line.‘speaks truth to power in such an entertaining, gripping way’ marian keyes‘clever and superbly crafted’ kate mosse‘gorgeously written, utterly compelling, and full of characters you will love and hate – and also love to hate’ sara collins‘the thinking person’s thriller. part highsmith, part waugh … a superbly gripping plot’ lucy foley",
+      "categories": [
+        "books",
+        "literature & fiction",
+        "contemporary fiction"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "untitled fiction one: the new and compulsive sunday times bestselling novel from elizabeth day; a suspenseful and thrilling insight into politics and privilege ‘intelligent, darkly humorous and brilliantly written’ stanley tucci‘this is elizabeth day''s writing at its finest’ dolly alderton‘a tantalising portrait of privilege and power’ the timesin this compulsive story of betrayal, old bonds and buried scandals, one british establishment family comes face to face with the consequences of privilege and the true cost of power.martin and ben were friends for decades ? best friends, martin would have said ? before the terrible events at ben’s 40th birthday party tore them apart. so when martin receives a surprise invitation back into the inner sanctum of the dazzling fitzmaurice family after seven years of silence, he can’t resist the chance to get his revenge.ben has risen through the ranks of power, and is now touted as the next prime minister. but martin can’t help but notice certain flies in the ointment… ben’s wife, serena, for instance, whose privileged existence is beginning to feel like a gilded cage. or their daughter, cosima, an environmental activist fighting against everything her parents once stood for. or the disgraced mp richard take, determined to make his big comeback. and then there’s fliss, the fitzmaurice black sheep, whose untimely death sparks more suspicion than closure. through their intertwined stories, we see a family – and a nation – unravelling under the weight of its secrets.with everyone watching, the stage is set for a reckoning. it''s time for martin and ben to confront what love truly means when everything?family, power, and loyalty?is on the line.‘speaks truth to power in such an entertaining, gripping way’ marian keyes‘clever and superbly crafted’ kate mosse‘gorgeously written, utterly compelling, and full of characters you will love and hate – and also love to hate’ sara collins‘the thinking person’s thriller. part highsmith, part waugh … a superbly gripping plot’ lucy foley books literature & fiction contemporary fiction",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "romance-primary keyword",
+      "keyword_trigger": "love",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: romance-primary keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "8a0ce038-24f4-4e70-b457-94da5a8f570a",
+      "asin": "9780008560003",
+      "title": "overspill: the brand new highly anticipated buzzy debut literary fiction novel for 2025",
+      "author": "charlotte paradise",
+      "publisher": "akan books",
+      "description": "tender, brutal, devastating, overspill is the debut novel from incredible new literary talent, charlotte paradise, perfect for fans of sally rooney and coco mellors''this book will break your heart, mend it, and send you away with hope'' lucy rose, author of the lamba gorgeous, aching, generous novel – this is the kind of book that demands to be passed between friends erin kelly, author of the house of mirrors''paradise brings the reader on a journey of both pleasure and pain'' madeline docherty, author of gender theory‘with fluid prose reminiscent of both jessica andrews'' watercolour-esque writing and coco mellors'' sculpted syntax’ jessie elland, author of the ladie upstairs‘raw, heart-breakingly precise and utterly luminous'' ella mcleod, author of rapunzella, or, don''t touch my hair‘a groundbreaking debut and one that readers will love to share between friends.'' nb magazine''i was more emotionally invested in the characters that i have been in a long'' molly aitken*********************************************sara is twenty-five. she has never used a tampon without having a panic attack.she starts dating miles. for three months, they don’t touch. miles respects her boundaries, though he longs for them to melt away. sara desires miles, but she knows her body, or rather she knows it is an unknowable thing.sara wants to be in love, to find a person who allows her to be herself. someone who is happy with everything she is and everything she isn’t. miles hopes he won’t hurt her.but how do you navigate a relationship for which there is no blueprint? how do you love someone when your body is not your own, and how do you reclaim it?******************************************readers adore overspill…''this book is not just an incredible read it''s essential''?????''unashamedly explores the barriers to female desire and the ways our bodies tell us what we''ve been trying to ignore''?????''one of the most tender, powerful and emotionally heavy books i''ve read. i couldn''t give this any less than five stars and i''d recommend it to everyone''?????''hugely moving''?????''this book has made me face some of my own hang ups and encouraged me to have open conversations. it’s not the point of the story, but it’s made me feel braver. i’m very very glad i read it'' ?????",
+      "categories": [
+        "books",
+        "health, family & personal development",
+        "healthy living & wellness"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "overspill: the brand new highly anticipated buzzy debut literary fiction novel for 2025 tender, brutal, devastating, overspill is the debut novel from incredible new literary talent, charlotte paradise, perfect for fans of sally rooney and coco mellors''this book will break your heart, mend it, and send you away with hope'' lucy rose, author of the lamba gorgeous, aching, generous novel – this is the kind of book that demands to be passed between friends erin kelly, author of the house of mirrors''paradise brings the reader on a journey of both pleasure and pain'' madeline docherty, author of gender theory‘with fluid prose reminiscent of both jessica andrews'' watercolour-esque writing and coco mellors'' sculpted syntax’ jessie elland, author of the ladie upstairs‘raw, heart-breakingly precise and utterly luminous'' ella mcleod, author of rapunzella, or, don''t touch my hair‘a groundbreaking debut and one that readers will love to share between friends.'' nb magazine''i was more emotionally invested in the characters that i have been in a long'' molly aitken*********************************************sara is twenty-five. she has never used a tampon without having a panic attack.she starts dating miles. for three months, they don’t touch. miles respects her boundaries, though he longs for them to melt away. sara desires miles, but she knows her body, or rather she knows it is an unknowable thing.sara wants to be in love, to find a person who allows her to be herself. someone who is happy with everything she is and everything she isn’t. miles hopes he won’t hurt her.but how do you navigate a relationship for which there is no blueprint? how do you love someone when your body is not your own, and how do you reclaim it?******************************************readers adore overspill…''this book is not just an incredible read it''s essential''?????''unashamedly explores the barriers to female desire and the ways our bodies tell us what we''ve been trying to ignore''?????''one of the most tender, powerful and emotionally heavy books i''ve read. i couldn''t give this any less than five stars and i''d recommend it to everyone''?????''hugely moving''?????''this book has made me face some of my own hang ups and encouraged me to have open conversations. it’s not the point of the story, but it’s made me feel braver. i’m very very glad i read it'' ????? books health, family & personal development healthy living & wellness",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "explicit sexual content keyword",
+      "keyword_trigger": "pleasure",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: explicit sexual content keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "dd773377-85ed-4110-9011-a11b67a17c62",
+      "asin": "9780008582517",
+      "title": "scarlet veil (2) — the shadow bride",
+      "author": "shelby mahurin",
+      "publisher": "electric monkey",
+      "description": "sink your teeth into a deliciously gothic enemies-to-lovers vampire romance, set in the world of the new york times bestselling series serpent & dove!full of everything i love: a sparkling and fully-realized heroine, an intricate and deadly system of magic, and a searing romance that kept me reading long into the night. – sarah j maas on serpent & dovecélie’s life is over. she took her final breath trying to save the people she loves?including the powerful and enigmatic vampire king, michal, who refused to let her go. when célie wakes, she cannot walk in the sun; she can hear her friends’ heartbeats and she craves their blood. michal has cursed her to the eternal existence of a vampire.but célie isn’t the only dead roaming the earth. her sister, filippa, has returned as a shadow of her former self, and other revenants are rising from their graves intent on revenge. the fragile balance between life and death has broken, awakening an even darker force?and he is coming for célie, ready to claim her as his bride. with the fate of their world at stake, célie and michal must set aside their searing attraction to mend the veil and right the balance, once and for all. in the thrilling conclusion of the duology set in the world of the new york times bestselling serpent & dove series by shelby mahurin, a vampire and the woman who tried to kill him prove that true love can conquer anything, even death.",
+      "categories": [
+        "books",
+        "teen & young adult",
+        "literature & fiction",
+        "action & adventure"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "scarlet veil (2) — the shadow bride sink your teeth into a deliciously gothic enemies-to-lovers vampire romance, set in the world of the new york times bestselling series serpent & dove!full of everything i love: a sparkling and fully-realized heroine, an intricate and deadly system of magic, and a searing romance that kept me reading long into the night. – sarah j maas on serpent & dovecélie’s life is over. she took her final breath trying to save the people she loves?including the powerful and enigmatic vampire king, michal, who refused to let her go. when célie wakes, she cannot walk in the sun; she can hear her friends’ heartbeats and she craves their blood. michal has cursed her to the eternal existence of a vampire.but célie isn’t the only dead roaming the earth. her sister, filippa, has returned as a shadow of her former self, and other revenants are rising from their graves intent on revenge. the fragile balance between life and death has broken, awakening an even darker force?and he is coming for célie, ready to claim her as his bride. with the fate of their world at stake, célie and michal must set aside their searing attraction to mend the veil and right the balance, once and for all. in the thrilling conclusion of the duology set in the world of the new york times bestselling serpent & dove series by shelby mahurin, a vampire and the woman who tried to kill him prove that true love can conquer anything, even death. books teen & young adult literature & fiction action & adventure",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "explicit sexual content keyword",
+      "keyword_trigger": "lover",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: explicit sexual content keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "6a049cb7-85ea-4675-8151-0d0c044271c7",
+      "asin": "9780008582524",
+      "title": "scarlet veil 2: the electrifying new ya vampire romantasy series from the author of tiktok sensation, serpent & dove",
+      "author": "shelby mahurin",
+      "publisher": "electric monkey",
+      "description": "sink your teeth into a deliciously gothic enemies-to-lovers vampire romance, set in the world of the new york times bestselling series serpent & dove! full of everything i love: a sparkling and fully-realized heroine, an intricate and deadly system of magic, and a searing romance that kept me reading long into the night. sarah j maas on serpent & dove vampires, powerful women, dark magic, morally grey love interests and an off-the-charts romance – this is the breathtaking finale to the stunning fantasy duology, the scarlet veil!",
+      "categories": [
+        "books",
+        "teen & young adult",
+        "literature & fiction",
+        "action & adventure"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "scarlet veil 2: the electrifying new ya vampire romantasy series from the author of tiktok sensation, serpent & dove sink your teeth into a deliciously gothic enemies-to-lovers vampire romance, set in the world of the new york times bestselling series serpent & dove! full of everything i love: a sparkling and fully-realized heroine, an intricate and deadly system of magic, and a searing romance that kept me reading long into the night. sarah j maas on serpent & dove vampires, powerful women, dark magic, morally grey love interests and an off-the-charts romance – this is the breathtaking finale to the stunning fantasy duology, the scarlet veil! books teen & young adult literature & fiction action & adventure",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "explicit sexual content keyword",
+      "keyword_trigger": "lover",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: explicit sexual content keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "3b5dc8a7-7645-4071-af68-38a0937ea5a5",
+      "asin": "9780008597016",
+      "title": "cursebound: the heart-wrenching sequel to the instant #1 sunday times bestselling romantasy faebound: book 2",
+      "author": "saara el-arifi",
+      "publisher": "harpervoyager",
+      "description": "the spellbinding sequel to the instant #1 sunday times bestseller, faebound‘engrossing […] you’ll definitely want more.’ good housekeepingreturn to the intoxicating world of the fae…betrayed by destiny.cursed by love. bound by hope.yeeran and lettle are no longer prisoners to the fae court, but now they’re bound by the shackles of their hearts … yeeran was born for war but is unprepared for love. she has left her new lover, the queen of the fae, to return to her homeland, only to find that her former lover now threatens war against the fae.left behind, her sister lettle is determined to break the curse that binds the fae to their realm. when a stranger appears in the city, lettle is convinced he’s the key. but the fates that once spoke to her have fallen silent.can lettle and yeeran discover the secret behind the curse – and unite these two worlds before they destroy each other?return to the intoxicating world of the fae in the seductive sequel to the no. 1 sunday times bestselling faebound. praise for the faebound trilogy:‘a romantic fantasy of epic proportions, crackling with magic and passion’ samantha shannon‘faebound is going to be your new obsession’ glamour‘a layered romantasy’ good housekeeping‘exquisite fantasy’ hannah kaner‘a stunning new spin on fae that will leave you gasping … an epic romance that’s brimming with heart’ kate dylan, bestselling author of mindwalker‘the most imaginative take on a steamy faerie court i’ve read in forever’ laura steven, award-winning author of the society for soulless girls''immersive, inclusive, and impressive'' thea guanzon, usa today and new york times bestselling author of the hurricane wars''a stunning, gripping addition to the romantasy genre'' lena jeong, author of and break the pretty kings''faebound will ensnare you while sweeping you off your feet'' cari thomas, sunday times bestselling author of threadneedle''joyously imagined and passionately told'' catriona silvey, author of meet me in another life''ambitious, brutal, seductive'' kat dunn, author of bitterthorn''epic in scope, and imagination'' ehigbor okusun, sunday times bestselling author of the tainted blood duology''seductive, dangerous, and sexy as hell!'' a. y. chao, #1 sunday times bestselling author of shanghai immortal",
+      "categories": [
+        "books",
+        "literature & fiction",
+        "myths, legends & sagas",
+        "european"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "cursebound: the heart-wrenching sequel to the instant #1 sunday times bestselling romantasy faebound: book 2 the spellbinding sequel to the instant #1 sunday times bestseller, faebound‘engrossing […] you’ll definitely want more.’ good housekeepingreturn to the intoxicating world of the fae…betrayed by destiny.cursed by love. bound by hope.yeeran and lettle are no longer prisoners to the fae court, but now they’re bound by the shackles of their hearts … yeeran was born for war but is unprepared for love. she has left her new lover, the queen of the fae, to return to her homeland, only to find that her former lover now threatens war against the fae.left behind, her sister lettle is determined to break the curse that binds the fae to their realm. when a stranger appears in the city, lettle is convinced he’s the key. but the fates that once spoke to her have fallen silent.can lettle and yeeran discover the secret behind the curse – and unite these two worlds before they destroy each other?return to the intoxicating world of the fae in the seductive sequel to the no. 1 sunday times bestselling faebound. praise for the faebound trilogy:‘a romantic fantasy of epic proportions, crackling with magic and passion’ samantha shannon‘faebound is going to be your new obsession’ glamour‘a layered romantasy’ good housekeeping‘exquisite fantasy’ hannah kaner‘a stunning new spin on fae that will leave you gasping … an epic romance that’s brimming with heart’ kate dylan, bestselling author of mindwalker‘the most imaginative take on a steamy faerie court i’ve read in forever’ laura steven, award-winning author of the society for soulless girls''immersive, inclusive, and impressive'' thea guanzon, usa today and new york times bestselling author of the hurricane wars''a stunning, gripping addition to the romantasy genre'' lena jeong, author of and break the pretty kings''faebound will ensnare you while sweeping you off your feet'' cari thomas, sunday times bestselling author of threadneedle''joyously imagined and passionately told'' catriona silvey, author of meet me in another life''ambitious, brutal, seductive'' kat dunn, author of bitterthorn''epic in scope, and imagination'' ehigbor okusun, sunday times bestselling author of the tainted blood duology''seductive, dangerous, and sexy as hell!'' a. y. chao, #1 sunday times bestselling author of shanghai immortal books literature & fiction myths, legends & sagas european",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "explicit sexual content keyword",
+      "keyword_trigger": "lover",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: explicit sexual content keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "abb81c34-a781-4b69-b0b1-368aaeb18e66",
+      "asin": "9780008602673",
+      "title": "pernickety boo: a beautifully illustrated, magical, fantasy adventure for kids aged 7+",
+      "author": "sally gardner, chris mould",
+      "publisher": "harpercollins",
+      "description": "‘this captivating series of adventures is ideal for those who love whimsical humour’ guardian, best children’s books of the year written by carnegie and costa award-winning author sally gardner and beautifully illustrated throughout by greenaway-shortlisted artist chris mould, pernickety boo is the unforgettable story of a very unusual umbrella. 'hello,' said the umbrella. 'gosh,' said the boy. the umbrella's handle was carved in the shape of a dog’s head, with a very long snout and a shiny nose and ears that flopped back. 'you can talk.' 'i suppose i can,' said the umbrella. 'do you have a name?' asked the boy. 'no,' said the umbrella. 'do i need a name?' 'yes,' said the small boy. 'you need one for someone to let you in at the front door, and another name to be let out the back door.' brought to life by a careless sorcerer, pernickety boo is a well-educated umbrella with unexplored magical powers – and after he is left behind on the london underground by his forgetful creator, pernickety must find an owner: someone who will truly love him. so when pernickety meets young sylvie moonshine and is welcomed into her home, he thinks that all of his prayers have been answered. but there are plenty of other people who are also interested in the magical umbrella, and who threaten to separate pernickety from his beloved sylvie, unless he can find a way to stop them. perfect for fans of a bear called paddington, the velveteen rabbit, and winnie-the-pooh, this instant classic is a book for the whole family to share.",
+      "categories": [
+        "books",
+        "children's books",
+        "literature & fiction",
+        "growing up & facts of life"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "pernickety boo: a beautifully illustrated, magical, fantasy adventure for kids aged 7+ ‘this captivating series of adventures is ideal for those who love whimsical humour’ guardian, best children’s books of the year written by carnegie and costa award-winning author sally gardner and beautifully illustrated throughout by greenaway-shortlisted artist chris mould, pernickety boo is the unforgettable story of a very unusual umbrella. 'hello,' said the umbrella. 'gosh,' said the boy. the umbrella's handle was carved in the shape of a dog’s head, with a very long snout and a shiny nose and ears that flopped back. 'you can talk.' 'i suppose i can,' said the umbrella. 'do you have a name?' asked the boy. 'no,' said the umbrella. 'do i need a name?' 'yes,' said the small boy. 'you need one for someone to let you in at the front door, and another name to be let out the back door.' brought to life by a careless sorcerer, pernickety boo is a well-educated umbrella with unexplored magical powers – and after he is left behind on the london underground by his forgetful creator, pernickety must find an owner: someone who will truly love him. so when pernickety meets young sylvie moonshine and is welcomed into her home, he thinks that all of his prayers have been answered. but there are plenty of other people who are also interested in the magical umbrella, and who threaten to separate pernickety from his beloved sylvie, unless he can find a way to stop them. perfect for fans of a bear called paddington, the velveteen rabbit, and winnie-the-pooh, this instant classic is a book for the whole family to share. books children's books literature & fiction growing up & facts of life",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "romance-primary keyword",
+      "keyword_trigger": "love",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: romance-primary keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "c4f97f24-de87-4f03-856b-3b4c88544d08",
+      "asin": "9780008604158",
+      "title": "out in the world: the 2024 international lgbtqia+ travel guide filled with pride",
+      "author": "stefan arestis, sebastien chaneac",
+      "publisher": "pavilion books",
+      "description": "out in the world is the indispensable guide to lgbtq+ travel from the nomadic boys – full of tips, advice and resources on the best and safest places to visit around the world. get ready for a fabulous adventure across the world with this essential guide to lgbtq+ travel. the nomadic boys share their favourite travel experiences spanning six continents in gorgeous technicolour, giving you tips, advice and resources for making the most of every destination. plan your own trip of a lifetime, exploring the world's most dazzling pride celebrations whilst discovering top-notch spots for great food and drink. from must-see landmarks to hidden gems – whether you dream of snorkelling in the philippines, skiing in canada, stargazing in new zealand or partying in the streets of mexico – this is your ticket to travel with pride! travel with confidence connect with local lgbtq+ communities find practical tips for travelling safely make the most of every destination",
+      "categories": [
+        "books",
+        "travel & tourism",
+        "food, lodging & transportation",
+        "restaurants & pubs"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "out in the world: the 2024 international lgbtqia+ travel guide filled with pride out in the world is the indispensable guide to lgbtq+ travel from the nomadic boys – full of tips, advice and resources on the best and safest places to visit around the world. get ready for a fabulous adventure across the world with this essential guide to lgbtq+ travel. the nomadic boys share their favourite travel experiences spanning six continents in gorgeous technicolour, giving you tips, advice and resources for making the most of every destination. plan your own trip of a lifetime, exploring the world's most dazzling pride celebrations whilst discovering top-notch spots for great food and drink. from must-see landmarks to hidden gems – whether you dream of snorkelling in the philippines, skiing in canada, stargazing in new zealand or partying in the streets of mexico – this is your ticket to travel with pride! travel with confidence connect with local lgbtq+ communities find practical tips for travelling safely make the most of every destination books travel & tourism food, lodging & transportation restaurants & pubs",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "lgbt keyword detected",
+      "keyword_trigger": "lgbtqia+",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: lgbt keyword detected",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "55243f8b-faf5-4fe0-897e-7a9addce6090",
+      "asin": "9780008606602",
+      "title": "the mission : the cia in the 21st century",
+      "author": "tim weiner",
+      "publisher": "william collins",
+      "description": "''no one has opened up the cia to us like weiner has, and the mission deserves to win him a second pulitzer'' john simpson, guardianthe epic successor to tim weiner’s national book award-winning classic,?legacy of ashes: a gripping and revelatory history of the cia in the 21st?century, reaching from 9/11 through the wars in afghanistan and iraq to today’s battles with russia and china – and with the president of the united states.at the turn of the century, the central intelligence agency was in crisis. the end of the cold war had robbed the agency of its mission. more than thirty overseas stations and bases had been shuttered, and scores that remained had been severely cut back. many countries where surveillance was once deemed crucial went uncovered. essential intelligence wasn’t being collected. at the dawn of the information age, the cia’s officers and analysts worked with outmoded technology, struggling to distinguish the clear signals of significant facts from the cacophony of background noise.then came september 11th, 2001. after the attacks, the cia transformed itself into a lethal paramilitary force, running secret prisons and brutal interrogations, mounting deadly drone attacks, and all but abandoning its core missions of espionage and counterespionage. the consequences were grave: the deaths of scores of its recruited foreign agents, the theft of its personnel files by chinese spies, the penetration of its computer networks by russian intelligence and american hackers, and the tragedies of afghanistan and iraq. a new generation of spies now must fight the hardest targets – moscow, beijing, tehran – while confronting a president who has attacked the cia as a subversive force.from pulitzer prize winner tim weiner,?the mission?tells the gripping, high-stakes story of the cia through the first quarter of the twenty-first century, revealing how the agency fought to rebuild the espionage powers it lost during the war on terror – and finally succeeded in penetrating the kremlin. the struggle has life-and-death consequences for america and its allies. the cia must reclaim its original mission: know thy enemies. the fate of the free world hangs in the balance.a masterpiece of reporting, the mission includes exclusive on-the-record interviews with six former cia directors, thirteen station chiefs, and scores of top spies who served undercover for decades and have never spoken to a journalist before.",
+      "categories": [
+        "books",
+        "higher education textbooks",
+        "social sciences",
+        "political science"
+      ],
+      "language": "non_english",
+      "metadata_missing": false,
+      "raw_text_blob": "the mission : the cia in the 21st century ''no one has opened up the cia to us like weiner has, and the mission deserves to win him a second pulitzer'' john simpson, guardianthe epic successor to tim weiner’s national book award-winning classic,?legacy of ashes: a gripping and revelatory history of the cia in the 21st?century, reaching from 9/11 through the wars in afghanistan and iraq to today’s battles with russia and china – and with the president of the united states.at the turn of the century, the central intelligence agency was in crisis. the end of the cold war had robbed the agency of its mission. more than thirty overseas stations and bases had been shuttered, and scores that remained had been severely cut back. many countries where surveillance was once deemed crucial went uncovered. essential intelligence wasn’t being collected. at the dawn of the information age, the cia’s officers and analysts worked with outmoded technology, struggling to distinguish the clear signals of significant facts from the cacophony of background noise.then came september 11th, 2001. after the attacks, the cia transformed itself into a lethal paramilitary force, running secret prisons and brutal interrogations, mounting deadly drone attacks, and all but abandoning its core missions of espionage and counterespionage. the consequences were grave: the deaths of scores of its recruited foreign agents, the theft of its personnel files by chinese spies, the penetration of its computer networks by russian intelligence and american hackers, and the tragedies of afghanistan and iraq. a new generation of spies now must fight the hardest targets – moscow, beijing, tehran – while confronting a president who has attacked the cia as a subversive force.from pulitzer prize winner tim weiner,?the mission?tells the gripping, high-stakes story of the cia through the first quarter of the twenty-first century, revealing how the agency fought to rebuild the espionage powers it lost during the war on terror – and finally succeeded in penetrating the kremlin. the struggle has life-and-death consequences for america and its allies. the cia must reclaim its original mission: know thy enemies. the fate of the free world hangs in the balance.a masterpiece of reporting, the mission includes exclusive on-the-record interviews with six former cia directors, thirteen station chiefs, and scores of top spies who served undercover for decades and have never spoken to a journalist before. books higher education textbooks social sciences political science",
+      "source_file": "sample_books.csv",
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "haram topic keyword",
+      "keyword_trigger": "political",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: haram topic keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    }
+  ],
+  "manual_review": [],
+  "statistics": {
+    "total": 21,
+    "approved": 4,
+    "banned": 17,
+    "manual_review": 0,
+    "banned_by_source": {
+      "keyword_scan": 17,
+      "nlp_classifier": 0
+    },
+    "manual_review_by_source": {
+      "keyword_scan": 0,
+      "nlp_classifier": 0,
+      "metadata_check": 0
+    }
+  }
+}

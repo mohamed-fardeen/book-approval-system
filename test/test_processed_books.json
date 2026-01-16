@@ -1,0 +1,54 @@
+[
+  {
+    "book_id": "6c520469-0ca5-43f5-9f6b-e4b6983fc3d3",
+    "asin": "b09946c4m8",
+    "title": "set of 2 books on sex education books in hindi | सेक्स एजुकेशन",
+    "author": "manoj publications",
+    "publisher": "manoj publications",
+    "description": "sawan presets the books on sms and jokes that laugh your blues away...",
+    "categories": [
+      "books",
+      "health, family & personal development",
+      "healthy living & wellness"
+    ],
+    "language": "hindi",
+    "metadata_missing": false,
+    "raw_text_blob": "set of 2 books on sex education books in hindi | सेक्स एजुकेशन sawan presets the books on sms and jokes that laugh your blues away... books health, family & personal development healthy living & wellness",
+    "source_file": "sample_books.csv"
+  },
+  {
+    "book_id": "467f0212-cb8b-4d45-9387-1f0f95c64ca6",
+    "asin": "b123456789",
+    "title": "clean romance novel",
+    "author": "jane smith",
+    "publisher": "romance pub",
+    "description": "a heartwarming tale of love and family in small town america.",
+    "categories": [
+      "books",
+      "literature & fiction",
+      "romance",
+      "contemporary"
+    ],
+    "language": "english",
+    "metadata_missing": false,
+    "raw_text_blob": "clean romance novel a heartwarming tale of love and family in small town america. books literature & fiction romance contemporary",
+    "source_file": "sample_books.csv"
+  },
+  {
+    "book_id": "3d4bc844-f4d2-4a62-a4d2-622a1c0a325f",
+    "asin": "b987654321",
+    "title": "islamic history guide",
+    "author": "ahmad khan",
+    "publisher": "islamic press",
+    "description": "comprehensive guide to islamic history and teachings.",
+    "categories": [
+      "books",
+      "religion",
+      "islam"
+    ],
+    "language": "english",
+    "metadata_missing": false,
+    "raw_text_blob": "islamic history guide comprehensive guide to islamic history and teachings. books religion islam",
+    "source_file": "sample_books.csv"
+  }
+]

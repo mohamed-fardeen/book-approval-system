@@ -1,0 +1,3 @@
+book_id,asin,title,final_decision,final_reason,final_sources
+test-501,B001FINANCE,Finance Rules for Business,APPROVED,no banned or ambiguous signals detected,"genre_filter, keyword_scan, nlp_classifier"
+test-504,B004KIDS,Kids Worksheets,APPROVED,no banned or ambiguous signals detected,"genre_filter, keyword_scan, nlp_classifier"

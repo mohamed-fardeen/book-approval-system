@@ -1,0 +1,179 @@
+{
+  "approved": [
+    {
+      "book_id": "test-501",
+      "asin": "B001FINANCE",
+      "title": "Finance Rules for Business",
+      "categories": [
+        "books",
+        "finance & accounting",
+        "business"
+      ],
+      "raw_text_blob": "finance rules for accounting and business management with practical examples",
+      "metadata_missing": false,
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "safe genre pass",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "APPROVED",
+      "final_reason": "no banned or ambiguous signals detected",
+      "final_sources": [
+        "genre_filter",
+        "keyword_scan",
+        "nlp_classifier"
+      ]
+    },
+    {
+      "book_id": "test-504",
+      "asin": "B004KIDS",
+      "title": "Kids Worksheets",
+      "categories": [
+        "books",
+        "children's books",
+        "workbooks",
+        "education"
+      ],
+      "raw_text_blob": "kids worksheets for education and learning",
+      "metadata_missing": false,
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "safe genre pass",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "APPROVED",
+      "final_reason": "no banned or ambiguous signals detected",
+      "final_sources": [
+        "genre_filter",
+        "keyword_scan",
+        "nlp_classifier"
+      ]
+    }
+  ],
+  "banned": [
+    {
+      "book_id": "test-502",
+      "asin": "B002SEXED",
+      "title": "Sex Education Guide",
+      "categories": [
+        "books",
+        "health, family & personal development"
+      ],
+      "raw_text_blob": "sex education guide with kamkala and sexual techniques",
+      "metadata_missing": false,
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "BANNED",
+      "keyword_gate_reason": "explicit sexual content keyword",
+      "keyword_trigger": "sex education",
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "BANNED",
+      "final_reason": "banned by keyword scan: explicit sexual content keyword",
+      "final_sources": [
+        "keyword_scan"
+      ]
+    },
+    {
+      "book_id": "test-506",
+      "asin": "B006POLITICAL",
+      "title": "Political Activism Guide",
+      "categories": [
+        "books",
+        "political science"
+      ],
+      "raw_text_blob": "political activism and social justice movements",
+      "metadata_missing": false,
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "BANNED",
+      "nlp_trigger_labels": [
+        "political_activism"
+      ],
+      "nlp_confidence": {
+        "political_activism": 0.72
+      },
+      "final_decision": "BANNED",
+      "final_reason": "banned by nlp classifier: ['political_activism']",
+      "final_sources": [
+        "nlp_classifier"
+      ]
+    }
+  ],
+  "manual_review": [
+    {
+      "book_id": "test-503",
+      "asin": "B003RELIGION",
+      "title": "Religion & Spirituality",
+      "categories": [
+        "books",
+        "religion & spirituality"
+      ],
+      "raw_text_blob": "religion & spirituality teachings and practices",
+      "metadata_missing": false,
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "ambiguous genre",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "MANUAL_REVIEW",
+      "nlp_trigger_labels": [
+        "islam_focused"
+      ],
+      "nlp_confidence": {
+        "islam_focused": 0.81
+      },
+      "final_decision": "MANUAL_REVIEW",
+      "final_reason": "manual review required by nlp classifier: ['islam_focused']",
+      "final_sources": [
+        "nlp_classifier"
+      ]
+    },
+    {
+      "book_id": "test-505",
+      "asin": "B005MISSING",
+      "title": "Mystery Book",
+      "categories": [],
+      "raw_text_blob": "mystery book content",
+      "metadata_missing": true,
+      "genre_gate_result": "CONTINUE",
+      "genre_gate_reason": "no categories found",
+      "keyword_gate_result": "CONTINUE",
+      "keyword_gate_reason": "no banned keywords found",
+      "keyword_trigger": null,
+      "nlp_gate_result": "CONTINUE",
+      "nlp_trigger_labels": [],
+      "nlp_confidence": {},
+      "final_decision": "MANUAL_REVIEW",
+      "final_reason": "manual review required: missing metadata",
+      "final_sources": [
+        "metadata_check"
+      ]
+    }
+  ],
+  "statistics": {
+    "total": 6,
+    "approved": 2,
+    "banned": 2,
+    "manual_review": 2,
+    "banned_by_source": {
+      "keyword_scan": 1,
+      "nlp_classifier": 1
+    },
+    "manual_review_by_source": {
+      "keyword_scan": 0,
+      "nlp_classifier": 1,
+      "metadata_check": 1
+    }
+  }
+}

@@ -1,0 +1,5 @@
+book_id,asin,title,final_decision,final_reason,final_sources
+020e319a-8f01-4625-a41a-9517e10335b0,9780008791681,"girls who play dead: an uputdownable gothic thriller from the author of their vicious games, for fans of holly jackson",APPROVED,no banned or ambiguous signals detected,"genre_filter, keyword_scan, nlp_classifier"
+3be4516b-0cc9-4d42-97ec-2cca15b73552,9780008498610,no escape: the true story of china s genocide of the uyghurs,APPROVED,no banned or ambiguous signals detected,"genre_filter, keyword_scan, nlp_classifier"
+e7b8cacc-f2c2-4760-a37f-1d9e660e0624,9780008503628,"little experts — superhero plants: chris packham’s unmissable, new illustrated non-fiction children’s book for 2025 on plants, the environment and protecting our planet",APPROVED,no banned or ambiguous signals detected,"genre_filter, keyword_scan, nlp_classifier"
+d18a573f-8730-40c0-9ab0-ec21b33eaeab,9780008587567,"santa & son: new for 2025, a hilarious, illustrated christmas adventure for young readers from bestselling children’s author david walliams",APPROVED,no banned or ambiguous signals detected,"genre_filter, keyword_scan, nlp_classifier"
